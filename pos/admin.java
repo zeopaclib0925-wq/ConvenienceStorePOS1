@@ -8,6 +8,6 @@ public class admin extends User {
 
     @Override
     public String getWelcomeMessage() {
-        return "Welcome, Administrator " + getUsername();
+        return "Welcome, Administrator " + getusername();
     }
 } 

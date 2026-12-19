@@ -8,6 +8,6 @@ public class cashier extends User {
 
     @Override
     public String getWelcomeMessage() {
-        return "Welcome, Cashier " + getUsername();
+        return "Welcome, Cashier " + getusername();
     }
 }
